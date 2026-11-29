@@ -41,6 +41,10 @@ export default defineConfig({
   themeConfig: {
     ...zhCnThemeConfigTranslations,
 
+    outline: {
+      level: "deep",
+    },
+
     socialLinks: [
       { icon: "github", link: "https://github.com/DuckDuckStudio/Articles" },
       { icon: "bilibili", link: "https://space.bilibili.com/2054654702" },
