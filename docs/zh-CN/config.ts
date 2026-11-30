@@ -58,6 +58,8 @@ export const themeConfigTranslations = {
   },
 
   footer: {
+    message:
+      '使用 <a href="https://vitepress.dev/zh/">VitePress</a> + <a href="https://github.com/catppuccin/vitepress">Catppuccin</a> (Latte + Mocha) 主题构建 ❤️',
     copyright: "版权所有 © 2024-至今 鸭鸭「カモ」",
   },
 

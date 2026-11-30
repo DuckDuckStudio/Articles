@@ -68,6 +68,10 @@ export default defineConfig({
       conf: "ini",
       gitignore: "git-commit",
     },
+    theme: {
+      light: "catppuccin-latte",
+      dark: "catppuccin-mocha",
+    },
   },
 
   vite: {
