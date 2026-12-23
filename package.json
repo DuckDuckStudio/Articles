@@ -1,12 +1,20 @@
 {
   "name": "Articles",
   "description": "鸭鸭「カモ」的文章",
+  "author": "鸭鸭「カモ」",
+  "type": "module",
   "scripts": {
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "prepare": "vp config"
   },
-  "author": "鸭鸭「カモ」",
+  "devDependencies": {
+    "@catppuccin/vitepress": "^0.1.4",
+    "vite-plus": "catalog:",
+    "vitepress": "2.0.0-alpha.21",
+    "vitepress-plugin-group-icons": "^1.8.2"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -14,11 +22,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.30.1",
-  "type": "module",
-  "devDependencies": {
-    "@catppuccin/vitepress": "^0.1.4",
-    "vitepress": "2.0.0-alpha.21",
-    "vitepress-plugin-group-icons": "^1.8.2"
-  }
+  "packageManager": "pnpm@12.30.1"
 }
