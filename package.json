@@ -10,11 +10,11 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.30.1",
   "type": "module",
   "devDependencies": {
     "@catppuccin/vitepress": "^0.1.4",
