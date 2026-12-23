@@ -17,16 +17,16 @@
 ![搜索 job ID 来添加自己的工作流](Add-status-checks.png)
 
 > [!NOTE]  
-> 这里搜的是 **job ID**。不是工作流文件名 (`test.yaml`)，也不是工作流名称 (`测试运行`)，也不是 job 名称 (`Windows上的测试`)。  
-> 
+> 这里搜的是 **job ID**。不是工作流文件名 (`test.yaml`)，也不是工作流名称 (`测试运行`)，也不是 job 名称 (`Windows上的测试`)。
+>
 > ```yaml [.github/workflows/test.yaml（不是搜文件名）]
 > name: 测试运行 # 不是这个
-> 
+>
 > on:
 >   # ...
-> 
+>
 > permissions: {}
-> 
+>
 > jobs:
 >   test-windows: # <- 是这个 // [!code highlight]
 >     name: Windows上的测试 # 不是这个

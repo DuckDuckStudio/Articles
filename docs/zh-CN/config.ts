@@ -1,8 +1,4 @@
-import {
-  defineAdditionalConfig,
-  type DefaultTheme,
-  type MarkdownLocaleOptions,
-} from "vitepress";
+import { defineAdditionalConfig, type DefaultTheme, type MarkdownLocaleOptions } from "vitepress";
 import { githubLink } from "../.vitepress/constants.ts";
 
 export const markdown: MarkdownLocaleOptions = {

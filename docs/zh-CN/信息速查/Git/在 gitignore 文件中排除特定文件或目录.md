@@ -1,6 +1,6 @@
 # 在 .gitignore 文件中排除特定文件或目录
 
-在使用 Git 进行版本控制时，有时我们需要忽略某些文件或目录，但又希望保留其中的某些特定文件或目录。这可以通过在 .gitignore 文件中使用 `!` 标志来实现。  
+在使用 Git 进行版本控制时，有时我们需要忽略某些文件或目录，但又希望保留其中的某些特定文件或目录。这可以通过在 .gitignore 文件中使用 `!` 标志来实现。
 
 ## 简单总结
 
@@ -30,9 +30,9 @@ PS> git clean -xn
 Would remove .vscode/
 ```
 
-这时候整个 `.vscode` 文件夹都被忽略了，但我们希望在版本控制中保留 `launch.json`。  
+这时候整个 `.vscode` 文件夹都被忽略了，但我们希望在版本控制中保留 `launch.json`。
 
-我们修改 `.gitignore` 成这样:  
+我们修改 `.gitignore` 成这样:
 
 ```gitignore
 # 尝试保留 .vscode/launch.json
@@ -51,9 +51,9 @@ PS> git clean -xn
 Would remove .vscode/
 ```
 
-看起来**不对**，Git 还是想要移除整个 `.vscode` 目录。这该怎么办捏？  
+看起来**不对**，Git 还是想要移除整个 `.vscode` 目录。这该怎么办捏？
 
-很简单，问题出在忽略那行——**我们这里是忽略整个 `.vscode` 目录而不是这个目录下的所有文件。**  
+很简单，问题出在忽略那行——**我们这里是忽略整个 `.vscode` 目录而不是这个目录下的所有文件。**
 
 ```gitignore
 # 忽略整个目录
@@ -63,7 +63,7 @@ Would remove .vscode/
 .vscode/*
 ```
 
-所以，这里把 `.vscode/` 改成 `.vscode/*` 就可以了:  
+所以，这里把 `.vscode/` 改成 `.vscode/*` 就可以了:
 
 ```powershell
 PS> cat .gitignore

@@ -1,6 +1,7 @@
 # 将 WSL 中的 Ubuntu 的默认语言修改为中文
 
 ## 1. 设置语言环境
+
 ```bash
 sudo dpkg-reconfigure locales
 ```
@@ -15,12 +16,13 @@ Generation complete.
 ```
 
 ![sudo dpkg-reconfigure locales - 1](imgs/修改Ubuntu语言/sudo%20dpkg-reconfigure%20locales-1.png)  
-(一直按 ↓ 键到最下面找到 `zh` 那些，按照你要简体还是繁体选，按空格确认，`Enter` 下一页)  
+(一直按 ↓ 键到最下面找到 `zh` 那些，按照你要简体还是繁体选，按空格确认，`Enter` 下一页)
 
 ![sudo dpkg-reconfigure locales - 2](imgs/修改Ubuntu语言/sudo%20dpkg-reconfigure%20locales-2.png)  
-(和上一页的操作方法一致，找到你刚选的那个按下`Enter`选中)  
+(和上一页的操作方法一致，找到你刚选的那个按下`Enter`选中)
 
 ## 2. 重启 WSL
+
 ```bash
 exit
 ```
@@ -31,7 +33,8 @@ wsl -d Ubuntu
 ```
 
 > [!TIP]  
-> 如果还有问题试试这个:  
+> 如果还有问题试试这个:
+>
 > ```bash
 > sudo apt update
 > sudo apt install language-pack-zh-hans

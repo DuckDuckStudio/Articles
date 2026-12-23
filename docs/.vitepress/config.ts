@@ -1,8 +1,5 @@
 import { defineConfig } from "vitepress";
-import {
-  groupIconMdPlugin,
-  groupIconVitePlugin,
-} from "vitepress-plugin-group-icons";
+import { groupIconMdPlugin, groupIconVitePlugin } from "vitepress-plugin-group-icons";
 import {
   markdown as zhCnMarkdown,
   themeConfigTranslations as zhCnThemeConfigTranslations,
@@ -32,10 +29,7 @@ export default defineConfig({
         href: "https://duckduckstudio.github.io/yazicbs.github.io/icos/articlesxico.png",
       },
     ],
-    [
-      "meta",
-      { name: "msvalidate.01", content: "612C029331B82A36203E6463CCE158FF" },
-    ],
+    ["meta", { name: "msvalidate.01", content: "612C029331B82A36203E6463CCE158FF" }],
   ],
 
   themeConfig: {
